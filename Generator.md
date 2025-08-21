@@ -51,7 +51,7 @@ Refer to the Content Pack section.
 
 After completing the metadata, you can use the command to generate the content pack (existing metadata will appear in the command):
 ```
-/kl pack <modid>
+/kl pack <packid>
 ```
 The generated path is: `/kubejs/contentpacks/...`
 
