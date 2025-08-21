@@ -1,3 +1,6 @@
+# wiki
+中文wiki: https://github.com/WhiseNT/kubeloader/wiki
+
 # KubeLoader - Next Generation KubeJS Development Framework
 
 ## Overview
